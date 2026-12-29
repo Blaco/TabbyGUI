@@ -1,0 +1,51 @@
+# Python and editor output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local TabbyAPI and TabbyTray configuration
+config.yml
+api_tokens.yml
+tabby_config.yml
+tabby_config.bak
+presets/
+models/
+loras/
+logs/
+
+# Downloaded model and adapter weights
+*.safetensors
+*.safetensors.index.json
+*.gguf
+*.pt
+*.pth
+*.bin
+*.model
+*.exl2
+*.exl3
+
+# Local GUI state and diagnostics
+.env
+.env.*
+desktop.json
+hub-view.json
+startup-error.log
+*.log
+*.pid
+tabbyapi-root.txt
+tabbygui-optimization.json
+tabbygui-source.json
+.tabbygui-downloads/
+*.bak
+*.tmp
+*.lnk
+*.url
+*.zip
+*.pre-tabbygui
+*.install-backup
+*.server-only-backup
+*.backup-*
